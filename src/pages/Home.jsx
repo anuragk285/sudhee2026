@@ -2,7 +2,6 @@ import React from 'react';
 import Hero from '../components/Hero';
 import About from '../components/About';
 import EventsRoadmap from '../components/EventsRoadmap';
-import Contact from '../components/Contact';
 
 const Home = () => {
     return (
@@ -10,7 +9,6 @@ const Home = () => {
             <Hero />
             <About />
             <EventsRoadmap />
-            <Contact />
         </div>
     );
 };
